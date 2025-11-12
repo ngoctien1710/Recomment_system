@@ -1,0 +1,1001 @@
+id,name,price_usd,category_en
+P0001,Silver Bracelet,1100.64,Jewelry products
+P0002,Frozen Shrimp,70.09,Aquatic / Seafood products
+P0003,Coffee Beans,45.12,Agricultural products
+P0004,Smart Greenhouse,110.78,High-tech agricultural products
+P0005,Canned Tuna,1749.68,Food products / Food goods
+P0006,Smart Greenhouse,2747.21,High-tech agricultural products
+P0007,Leather Jacket,411.51,Fashion products
+P0008,Ballpoint Pen,754.79,Stationery goods / Office supplies
+P0009,Shampoo Dove,4591.14,Cosmetics and personal care products
+P0010,Canned Tuna,4532.96,Food products / Food goods
+P0011,Detergent Liquid,4477.29,Chemical goods
+P0012,Portland Cement,186.3,Construction materials / Building goods
+P0013,Leather Belt,1091.12,Leather and footwear products
+P0014,Canned Tuna,4177.82,Food products / Food goods
+P0015,Cuttlefish,299.77,Aquatic / Seafood products
+P0016,Dining Table,3721.15,Furniture goods
+P0017,Ceramic Vase,643.18,Handicraft goods / Artisan products
+P0018,Midea Air Conditioner,4800.68,Electrical and refrigeration goods
+P0019,Doll Barbie,1023.23,Toy products
+P0020,Notebook A4,1153.51,Stationery goods / Office supplies
+P0021,Chocolate Bar,3784.58,Food products / Food goods
+P0022,Car Tire Michelin,1373.92,Automotive goods / Vehicle parts
+P0023,Honda Engine,3939.88,Automotive goods / Vehicle parts
+P0024,Ballpoint Pen,4570.26,Stationery goods / Office supplies
+P0025,Fertilizer NPK,652.82,Chemical goods
+P0026,Organic Rice,3541.0,Food products / Food goods
+P0027,Cotton T-Shirt,1862.23,Textile and garment goods
+P0028,Silk Scarf,2965.13,Textile and garment goods
+P0029,Fertilizer NPK,494.13,Chemical goods
+P0030,Cashew Nuts,4645.44,Agricultural products
+P0031,Detergent Liquid,3413.4,Chemical goods
+P0032,Paracetamol 500mg,3222.63,Medical and pharmaceutical goods
+P0033,Chocolate Bar,2819.72,Food products / Food goods
+P0034,Notebook A4,550.53,Stationery goods / Office supplies
+P0035,Organic Rice,4663.0,Food products / Food goods
+P0036,Steel Rebar,4886.32,Construction materials / Building goods
+P0037,Thermometer,3410.45,Medical and pharmaceutical goods
+P0038,Wooden Wardrobe,650.81,Furniture goods
+P0039,Remote Car,3696.42,Toy products
+P0040,Cuttlefish,3479.62,Aquatic / Seafood products
+P0041,Rubber Tire,2589.3,Plastic and rubber goods
+P0042,Toyota Brake Pad,4577.71,Automotive goods / Vehicle parts
+P0043,Paracetamol 500mg,4824.16,Medical and pharmaceutical goods
+P0044,Honda Engine,3295.76,Automotive goods / Vehicle parts
+P0045,Electric Kettle,4085.51,Household goods / Home appliances
+P0046,Nivea Cream,1483.17,Cosmetics and personal care products
+P0047,Gold Ring,4300.11,Jewelry products
+P0048,Gold Ring,2546.88,Jewelry products
+P0049,Plastic Container,2254.52,Plastic and rubber goods
+P0050,Shampoo Dove,3177.04,Cosmetics and personal care products
+P0051,Cotton T-Shirt,3496.4,Textile and garment goods
+P0052,Diamond Necklace,4370.77,Jewelry products
+P0053,Ballpoint Pen,1349.81,Stationery goods / Office supplies
+P0054,Steel Rebar,2960.42,Construction materials / Building goods
+P0055,Hydraulic Pump,929.42,Mechanical / Industrial goods
+P0056,Wood Carving,4845.91,Handicraft goods / Artisan products
+P0057,Crude Oil Barrel,728.83,Energy goods
+P0058,Ceiling Fan,3340.75,Household goods / Home appliances
+P0059,iPhone 15,4308.14,Electronic goods
+P0060,Red Brick,2540.81,Construction materials / Building goods
+P0061,Denim Jeans,3896.41,Textile and garment goods
+P0062,Silver Bracelet,864.4,Jewelry products
+P0063,Ceramic Vase,2383.75,Handicraft goods / Artisan products
+P0064,Canned Tuna,4785.49,Food products / Food goods
+P0065,Salmon Fillet,4372.01,Aquatic / Seafood products
+P0066,CNC Machine,2012.19,Mechanical / Industrial goods
+P0067,Nike Sneakers,2293.01,Leather and footwear products
+P0068,Rice Cooker,3361.55,Household goods / Home appliances
+P0069,Dell Laptop XPS,1275.64,Information technology (IT) products
+P0070,Rice Grain,3667.72,Agricultural products
+P0071,PVC Pipe,529.53,Plastic and rubber goods
+P0072,Hydroponic Lettuce,3086.94,High-tech agricultural products
+P0073,Leather Wallet,4078.51,Leather and footwear products
+P0074,Car Tire Michelin,969.62,Automotive goods / Vehicle parts
+P0075,Stapler,3748.07,Stationery goods / Office supplies
+P0076,Thermometer,3631.69,Medical and pharmaceutical goods
+P0077,Thermometer,2938.27,Medical and pharmaceutical goods
+P0078,Wooden Wardrobe,3987.23,Furniture goods
+P0079,Heineken Beer,3349.88,Beverage products
+P0080,Silk Tie,3675.44,Fashion products
+P0081,Salmon Fillet,659.64,Aquatic / Seafood products
+P0082,Hydraulic Pump,3668.0,Mechanical / Industrial goods
+P0083,Ceramic Vase,4718.67,Handicraft goods / Artisan products
+P0084,Leather Belt,4517.1,Leather and footwear products
+P0085,Lego Set,4930.11,Toy products
+P0086,Ceiling Fan,3743.68,Household goods / Home appliances
+P0087,Handmade Basket,2729.4,Handicraft goods / Artisan products
+P0088,Rice Cooker,791.4,Household goods / Home appliances
+P0089,Rice Cooker,2909.46,Household goods / Home appliances
+P0090,Cuttlefish,427.45,Aquatic / Seafood products
+P0091,Cotton T-Shirt,3062.99,Textile and garment goods
+P0092,Chocolate Bar,2146.2,Food products / Food goods
+P0093,Fertilizer NPK,1977.97,Chemical goods
+P0094,Starbucks Coffee,3750.6,Beverage products
+P0095,Hydraulic Pump,3775.39,Mechanical / Industrial goods
+P0096,Samsung Galaxy S23,681.62,Electronic goods
+P0097,CNC Machine,2514.91,Mechanical / Industrial goods
+P0098,Dining Table,2271.66,Furniture goods
+P0099,Frozen Shrimp,4054.56,Aquatic / Seafood products
+P0100,Rice Grain,850.15,Agricultural products
+P0101,Natural Gas Cylinder,2759.42,Energy goods
+P0102,Dell Laptop XPS,1095.44,Information technology (IT) products
+P0103,Paracetamol 500mg,1548.18,Medical and pharmaceutical goods
+P0104,Surgical Mask,1413.13,Medical and pharmaceutical goods
+P0105,Plastic Container,2810.45,Plastic and rubber goods
+P0106,Nike Sneakers,2050.29,Leather and footwear products
+P0107,Coca Cola,4020.34,Beverage products
+P0108,Handmade Basket,2392.06,Handicraft goods / Artisan products
+P0109,Smart Greenhouse,82.22,High-tech agricultural products
+P0110,Honda Engine,2663.31,Automotive goods / Vehicle parts
+P0111,CNC Machine,3856.55,Mechanical / Industrial goods
+P0112,Hydroponic Lettuce,4031.11,High-tech agricultural products
+P0113,Ballpoint Pen,977.8,Stationery goods / Office supplies
+P0114,Hydraulic Pump,1687.61,Mechanical / Industrial goods
+P0115,Toyota Brake Pad,4863.29,Automotive goods / Vehicle parts
+P0116,LG Soundbar,3293.17,Electronic goods
+P0117,Canned Tuna,387.73,Food products / Food goods
+P0118,Nike Sneakers,1352.46,Leather and footwear products
+P0119,Nivea Cream,2620.77,Cosmetics and personal care products
+P0120,Ceiling Fan,3362.98,Household goods / Home appliances
+P0121,Doll Barbie,1252.58,Toy products
+P0122,Frozen Shrimp,681.67,Aquatic / Seafood products
+P0123,Denim Jeans,4273.51,Textile and garment goods
+P0124,LG Soundbar,2514.25,Electronic goods
+P0125,Heineken Beer,2765.48,Beverage products
+P0126,Chocolate Bar,2112.6,Food products / Food goods
+P0127,Hydraulic Pump,4003.32,Mechanical / Industrial goods
+P0128,Red Brick,4882.64,Construction materials / Building goods
+P0129,Coca Cola,2042.62,Beverage products
+P0130,Wood Carving,1718.8,Handicraft goods / Artisan products
+P0131,Rice Cooker,4658.74,Household goods / Home appliances
+P0132,Sunglasses Ray-Ban,184.44,Fashion products
+P0133,Handmade Basket,1234.19,Handicraft goods / Artisan products
+P0134,Thermometer,1283.65,Medical and pharmaceutical goods
+P0135,Ceiling Fan,3932.14,Household goods / Home appliances
+P0136,Natural Gas Cylinder,3506.53,Energy goods
+P0137,Surgical Mask,2898.62,Medical and pharmaceutical goods
+P0138,Ceiling Fan,2559.03,Household goods / Home appliances
+P0139,Midea Air Conditioner,4473.5,Electrical and refrigeration goods
+P0140,Coal 50kg,1451.65,Energy goods
+P0141,Silver Bracelet,4931.78,Jewelry products
+P0142,Frozen Shrimp,4740.32,Aquatic / Seafood products
+P0143,Gold Ring,2723.69,Jewelry products
+P0144,Nike Sneakers,3878.81,Leather and footwear products
+P0145,LG Soundbar,3926.29,Electronic goods
+P0146,Notebook A4,1267.08,Stationery goods / Office supplies
+P0147,Natural Gas Cylinder,2087.79,Energy goods
+P0148,Diamond Necklace,1778.81,Jewelry products
+P0149,Stapler,2019.46,Stationery goods / Office supplies
+P0150,Leather Jacket,3352.26,Fashion products
+P0151,Heineken Beer,3257.16,Beverage products
+P0152,Car Tire Michelin,1209.1,Automotive goods / Vehicle parts
+P0153,Leather Wallet,2810.34,Leather and footwear products
+P0154,Smart Greenhouse,600.14,High-tech agricultural products
+P0155,Rubber Tire,4690.61,Plastic and rubber goods
+P0156,Handmade Basket,367.58,Handicraft goods / Artisan products
+P0157,Salmon Fillet,2749.97,Aquatic / Seafood products
+P0158,Samsung Galaxy S23,2787.57,Electronic goods
+P0159,Stapler,2116.89,Stationery goods / Office supplies
+P0160,Leather Jacket,3663.59,Fashion products
+P0161,Smart Greenhouse,3054.26,High-tech agricultural products
+P0162,Detergent Liquid,747.4,Chemical goods
+P0163,Thermometer,4190.27,Medical and pharmaceutical goods
+P0164,Cuttlefish,1554.93,Aquatic / Seafood products
+P0165,Paracetamol 500mg,1608.38,Medical and pharmaceutical goods
+P0166,Salmon Fillet,33.54,Aquatic / Seafood products
+P0167,Natural Gas Cylinder,4140.14,Energy goods
+P0168,Gold Ring,3624.44,Jewelry products
+P0169,Dell Laptop XPS,4459.86,Information technology (IT) products
+P0170,Ceiling Fan,603.53,Household goods / Home appliances
+P0171,Cuttlefish,2514.33,Aquatic / Seafood products
+P0172,Handmade Basket,236.68,Handicraft goods / Artisan products
+P0173,Organic Rice,4669.1,Food products / Food goods
+P0174,Organic Rice,282.98,Food products / Food goods
+P0175,Samsung Refrigerator,3411.83,Electrical and refrigeration goods
+P0176,Ceiling Fan,4717.65,Household goods / Home appliances
+P0177,Stapler,3976.05,Stationery goods / Office supplies
+P0178,Fertilizer NPK,1576.42,Chemical goods
+P0179,Stapler,1907.4,Stationery goods / Office supplies
+P0180,Sunglasses Ray-Ban,4503.19,Fashion products
+P0181,Rice Cooker,4290.74,Household goods / Home appliances
+P0182,Leather Jacket,585.41,Fashion products
+P0183,Organic Rice,1827.21,Food products / Food goods
+P0184,Cotton T-Shirt,740.55,Textile and garment goods
+P0185,Chocolate Bar,4646.07,Food products / Food goods
+P0186,Car Tire Michelin,1651.02,Automotive goods / Vehicle parts
+P0187,Leather Jacket,2278.11,Fashion products
+P0188,Notebook A4,2088.32,Stationery goods / Office supplies
+P0189,Dining Table,1804.03,Furniture goods
+P0190,Hydroponic Lettuce,1549.75,High-tech agricultural products
+P0191,Cuttlefish,3370.98,Aquatic / Seafood products
+P0192,Salmon Fillet,3290.24,Aquatic / Seafood products
+P0193,Lego Set,1019.94,Toy products
+P0194,Hydroponic Lettuce,2646.03,High-tech agricultural products
+P0195,Remote Car,1094.77,Toy products
+P0196,Surgical Mask,425.57,Medical and pharmaceutical goods
+P0197,Wooden Wardrobe,2743.83,Furniture goods
+P0198,Silver Bracelet,2423.73,Jewelry products
+P0199,Crude Oil Barrel,3301.17,Energy goods
+P0200,Honda Engine,2339.23,Automotive goods / Vehicle parts
+P0201,Plastic Container,1108.92,Plastic and rubber goods
+P0202,Wooden Wardrobe,3580.93,Furniture goods
+P0203,Electric Kettle,3420.64,Household goods / Home appliances
+P0204,Office Chair,2230.5,Furniture goods
+P0205,Car Tire Michelin,2431.29,Automotive goods / Vehicle parts
+P0206,Electric Kettle,1681.14,Household goods / Home appliances
+P0207,Dell Laptop XPS,2377.2,Information technology (IT) products
+P0208,Car Tire Michelin,4523.63,Automotive goods / Vehicle parts
+P0209,Portland Cement,4980.24,Construction materials / Building goods
+P0210,Coffee Beans,2643.82,Agricultural products
+P0211,Cashew Nuts,1042.27,Agricultural products
+P0212,Stapler,2608.82,Stationery goods / Office supplies
+P0213,Car Tire Michelin,4622.39,Automotive goods / Vehicle parts
+P0214,Denim Jeans,2526.37,Textile and garment goods
+P0215,Remote Car,1584.48,Toy products
+P0216,Leather Wallet,2225.6,Leather and footwear products
+P0217,Midea Air Conditioner,3771.66,Electrical and refrigeration goods
+P0218,LG Soundbar,575.53,Electronic goods
+P0219,Steel Rebar,3430.48,Construction materials / Building goods
+P0220,Hydroponic Lettuce,1163.82,High-tech agricultural products
+P0221,Notebook A4,206.86,Stationery goods / Office supplies
+P0222,Detergent Liquid,1330.79,Chemical goods
+P0223,Shampoo Dove,4047.8,Cosmetics and personal care products
+P0224,Salmon Fillet,3293.19,Aquatic / Seafood products
+P0225,Ceramic Vase,4757.89,Handicraft goods / Artisan products
+P0226,Ceramic Vase,2073.96,Handicraft goods / Artisan products
+P0227,Rice Grain,1346.89,Agricultural products
+P0228,Steel Rebar,1784.67,Construction materials / Building goods
+P0229,Rice Grain,3079.07,Agricultural products
+P0230,Electric Kettle,1581.55,Household goods / Home appliances
+P0231,Surgical Mask,1332.76,Medical and pharmaceutical goods
+P0232,Wood Carving,1074.17,Handicraft goods / Artisan products
+P0233,Office Chair,871.65,Furniture goods
+P0234,Ballpoint Pen,4976.67,Stationery goods / Office supplies
+P0235,Frozen Shrimp,3574.85,Aquatic / Seafood products
+P0236,Rubber Tire,2778.79,Plastic and rubber goods
+P0237,Coffee Beans,4868.35,Agricultural products
+P0238,Rice Grain,4234.53,Agricultural products
+P0239,Perfume Chanel,1427.43,Cosmetics and personal care products
+P0240,CNC Machine,2558.62,Mechanical / Industrial goods
+P0241,Wooden Wardrobe,3482.71,Furniture goods
+P0242,Detergent Liquid,1051.36,Chemical goods
+P0243,Samsung Galaxy S23,3313.61,Electronic goods
+P0244,Leather Wallet,2421.75,Leather and footwear products
+P0245,Red Brick,1061.29,Construction materials / Building goods
+P0246,Lego Set,1771.21,Toy products
+P0247,Shampoo Dove,3146.05,Cosmetics and personal care products
+P0248,Rice Cooker,1867.25,Household goods / Home appliances
+P0249,Thermometer,140.91,Medical and pharmaceutical goods
+P0250,Paracetamol 500mg,4364.78,Medical and pharmaceutical goods
+P0251,Handmade Basket,2606.73,Handicraft goods / Artisan products
+P0252,Rubber Tire,3823.75,Plastic and rubber goods
+P0253,Industrial Motor,3456.83,Mechanical / Industrial goods
+P0254,Diamond Necklace,3020.16,Jewelry products
+P0255,Smart Greenhouse,3672.0,High-tech agricultural products
+P0256,Chocolate Bar,4733.04,Food products / Food goods
+P0257,Frozen Shrimp,4539.88,Aquatic / Seafood products
+P0258,Heineken Beer,1327.17,Beverage products
+P0259,Coal 50kg,3140.24,Energy goods
+P0260,Doll Barbie,3329.41,Toy products
+P0261,LG Soundbar,4902.52,Electronic goods
+P0262,Remote Car,3486.53,Toy products
+P0263,Wood Carving,583.23,Handicraft goods / Artisan products
+P0264,Natural Gas Cylinder,2792.67,Energy goods
+P0265,Red Brick,2563.96,Construction materials / Building goods
+P0266,LG Soundbar,1099.19,Electronic goods
+P0267,Dining Table,4124.5,Furniture goods
+P0268,HP Server Pro,4267.88,Information technology (IT) products
+P0269,Rubber Tire,3909.3,Plastic and rubber goods
+P0270,Gold Ring,4186.46,Jewelry products
+P0271,Plastic Container,666.5,Plastic and rubber goods
+P0272,Coffee Beans,4826.37,Agricultural products
+P0273,Silver Bracelet,4809.67,Jewelry products
+P0274,Washing machine Toshiba,3537.56,Electrical and refrigeration goods
+P0275,CNC Machine,3224.29,Mechanical / Industrial goods
+P0276,Cashew Nuts,1676.68,Agricultural products
+P0277,Cashew Nuts,822.7,Agricultural products
+P0278,Notebook A4,4727.74,Stationery goods / Office supplies
+P0279,Handmade Basket,880.94,Handicraft goods / Artisan products
+P0280,Nivea Cream,4178.38,Cosmetics and personal care products
+P0281,Red Brick,4189.03,Construction materials / Building goods
+P0282,Dell Laptop XPS,485.74,Information technology (IT) products
+P0283,Midea Air Conditioner,4548.72,Electrical and refrigeration goods
+P0284,Wooden Wardrobe,2619.92,Furniture goods
+P0285,Chocolate Bar,893.97,Food products / Food goods
+P0286,Ceramic Vase,2542.32,Handicraft goods / Artisan products
+P0287,Nike Sneakers,2999.65,Leather and footwear products
+P0288,Silver Bracelet,1806.02,Jewelry products
+P0289,Handmade Basket,2649.23,Handicraft goods / Artisan products
+P0290,Salmon Fillet,2542.56,Aquatic / Seafood products
+P0291,Leather Belt,1931.41,Leather and footwear products
+P0292,Car Tire Michelin,4129.71,Automotive goods / Vehicle parts
+P0293,Rubber Tire,2461.57,Plastic and rubber goods
+P0294,Cashew Nuts,1972.09,Agricultural products
+P0295,Rubber Tire,1101.23,Plastic and rubber goods
+P0296,Frozen Shrimp,2469.21,Aquatic / Seafood products
+P0297,Fertilizer NPK,4235.02,Chemical goods
+P0298,Diamond Necklace,2329.48,Jewelry products
+P0299,Rubber Tire,1955.73,Plastic and rubber goods
+P0300,PVC Pipe,42.98,Plastic and rubber goods
+P0301,Smart Greenhouse,2827.94,High-tech agricultural products
+P0302,Wood Carving,2998.62,Handicraft goods / Artisan products
+P0303,Sunglasses Ray-Ban,1096.91,Fashion products
+P0304,Office Chair,1950.71,Furniture goods
+P0305,Crude Oil Barrel,4613.31,Energy goods
+P0306,Cuttlefish,3135.09,Aquatic / Seafood products
+P0307,Organic Rice,1234.39,Food products / Food goods
+P0308,Starbucks Coffee,3686.18,Beverage products
+P0309,Cashew Nuts,2191.26,Agricultural products
+P0310,Samsung Refrigerator,1377.55,Electrical and refrigeration goods
+P0311,Portland Cement,210.37,Construction materials / Building goods
+P0312,Industrial Motor,571.81,Mechanical / Industrial goods
+P0313,Ceramic Vase,41.69,Handicraft goods / Artisan products
+P0314,Ceramic Vase,3790.35,Handicraft goods / Artisan products
+P0315,Industrial Motor,4739.28,Mechanical / Industrial goods
+P0316,Dining Table,2100.35,Furniture goods
+P0317,Lego Set,4629.3,Toy products
+P0318,Salmon Fillet,434.6,Aquatic / Seafood products
+P0319,Automatic Drip Irrigation,1226.67,High-tech agricultural products
+P0320,Dell Laptop XPS,2888.58,Information technology (IT) products
+P0321,Ballpoint Pen,4237.9,Stationery goods / Office supplies
+P0322,Toyota Brake Pad,2024.18,Automotive goods / Vehicle parts
+P0323,Industrial Motor,4467.15,Mechanical / Industrial goods
+P0324,Automatic Drip Irrigation,2287.09,High-tech agricultural products
+P0325,iPhone 15,803.43,Electronic goods
+P0326,Paracetamol 500mg,1183.23,Medical and pharmaceutical goods
+P0327,Dining Table,1950.4,Furniture goods
+P0328,Portland Cement,93.89,Construction materials / Building goods
+P0329,Leather Jacket,3351.13,Fashion products
+P0330,Frozen Shrimp,4869.6,Aquatic / Seafood products
+P0331,Rubber Tire,96.72,Plastic and rubber goods
+P0332,Nike Sneakers,3421.95,Leather and footwear products
+P0333,Samsung Refrigerator,2312.08,Electrical and refrigeration goods
+P0334,Cotton T-Shirt,904.27,Textile and garment goods
+P0335,Samsung Refrigerator,357.56,Electrical and refrigeration goods
+P0336,Rice Cooker,3210.64,Household goods / Home appliances
+P0337,Plastic Container,1110.56,Plastic and rubber goods
+P0338,Rice Cooker,610.06,Household goods / Home appliances
+P0339,Cotton T-Shirt,1327.96,Textile and garment goods
+P0340,Samsung Galaxy S23,1745.9,Electronic goods
+P0341,Frozen Shrimp,4418.69,Aquatic / Seafood products
+P0342,Cisco Router,3637.59,Information technology (IT) products
+P0343,Honda Engine,3759.44,Automotive goods / Vehicle parts
+P0344,Ceiling Fan,1213.3,Household goods / Home appliances
+P0345,Crude Oil Barrel,1553.05,Energy goods
+P0346,Coca Cola,3870.76,Beverage products
+P0347,Steel Rebar,2728.65,Construction materials / Building goods
+P0348,Leather Jacket,3237.36,Fashion products
+P0349,Nike Sneakers,4721.76,Leather and footwear products
+P0350,Detergent Liquid,4435.82,Chemical goods
+P0351,Surgical Mask,1964.08,Medical and pharmaceutical goods
+P0352,Rubber Tire,3710.83,Plastic and rubber goods
+P0353,Shampoo Dove,1439.9,Cosmetics and personal care products
+P0354,Detergent Liquid,3420.31,Chemical goods
+P0355,Red Brick,4978.75,Construction materials / Building goods
+P0356,Toyota Brake Pad,3600.05,Automotive goods / Vehicle parts
+P0357,Frozen Shrimp,1270.2,Aquatic / Seafood products
+P0358,Canned Tuna,2811.42,Food products / Food goods
+P0359,Thermometer,2159.9,Medical and pharmaceutical goods
+P0360,Diamond Necklace,803.54,Jewelry products
+P0361,Frozen Shrimp,1633.09,Aquatic / Seafood products
+P0362,Silk Tie,373.09,Fashion products
+P0363,Perfume Chanel,4326.95,Cosmetics and personal care products
+P0364,Remote Car,3207.9,Toy products
+P0365,Rice Cooker,2970.48,Household goods / Home appliances
+P0366,Fertilizer NPK,4831.76,Chemical goods
+P0367,Silk Scarf,1465.7,Textile and garment goods
+P0368,Organic Rice,4956.3,Food products / Food goods
+P0369,Shampoo Dove,4071.76,Cosmetics and personal care products
+P0370,Organic Rice,1092.87,Food products / Food goods
+P0371,Silver Bracelet,844.13,Jewelry products
+P0372,Heineken Beer,1863.1,Beverage products
+P0373,Ceramic Vase,3203.97,Handicraft goods / Artisan products
+P0374,Rice Grain,1194.72,Agricultural products
+P0375,Thermometer,4828.93,Medical and pharmaceutical goods
+P0376,Automatic Drip Irrigation,1760.48,High-tech agricultural products
+P0377,Ceramic Vase,1238.54,Handicraft goods / Artisan products
+P0378,Stapler,576.98,Stationery goods / Office supplies
+P0379,Leather Wallet,2873.77,Leather and footwear products
+P0380,Stapler,661.18,Stationery goods / Office supplies
+P0381,Notebook A4,4677.05,Stationery goods / Office supplies
+P0382,Paint Acrylic,4290.24,Chemical goods
+P0383,Stapler,208.75,Stationery goods / Office supplies
+P0384,Electric Kettle,4135.9,Household goods / Home appliances
+P0385,Surgical Mask,1298.0,Medical and pharmaceutical goods
+P0386,Lego Set,4343.19,Toy products
+P0387,Cisco Router,519.82,Information technology (IT) products
+P0388,Remote Car,3146.99,Toy products
+P0389,Coffee Beans,2498.3,Agricultural products
+P0390,Smart Greenhouse,1354.1,High-tech agricultural products
+P0391,Silver Bracelet,218.75,Jewelry products
+P0392,Doll Barbie,4738.4,Toy products
+P0393,Cotton T-Shirt,109.97,Textile and garment goods
+P0394,Rice Grain,3216.4,Agricultural products
+P0395,Denim Jeans,234.19,Textile and garment goods
+P0396,Stapler,2627.34,Stationery goods / Office supplies
+P0397,Car Tire Michelin,2867.43,Automotive goods / Vehicle parts
+P0398,Salmon Fillet,4586.88,Aquatic / Seafood products
+P0399,Gold Ring,3922.91,Jewelry products
+P0400,Remote Car,2446.35,Toy products
+P0401,Paint Acrylic,1903.76,Chemical goods
+P0402,Steel Rebar,827.88,Construction materials / Building goods
+P0403,Samsung Refrigerator,3096.3,Electrical and refrigeration goods
+P0404,Doll Barbie,3769.25,Toy products
+P0405,Perfume Chanel,3756.21,Cosmetics and personal care products
+P0406,PVC Pipe,2563.93,Plastic and rubber goods
+P0407,Coffee Beans,3202.13,Agricultural products
+P0408,Silk Tie,2666.69,Fashion products
+P0409,Hydraulic Pump,4481.16,Mechanical / Industrial goods
+P0410,Silver Bracelet,897.08,Jewelry products
+P0411,LG Soundbar,3483.32,Electronic goods
+P0412,Cuttlefish,421.4,Aquatic / Seafood products
+P0413,Dining Table,970.34,Furniture goods
+P0414,Steel Rebar,1899.16,Construction materials / Building goods
+P0415,Smart Greenhouse,3316.74,High-tech agricultural products
+P0416,Red Brick,3261.32,Construction materials / Building goods
+P0417,Leather Jacket,3378.75,Fashion products
+P0418,Wooden Wardrobe,4681.63,Furniture goods
+P0419,Cotton T-Shirt,2416.79,Textile and garment goods
+P0420,Cashew Nuts,584.53,Agricultural products
+P0421,Leather Jacket,3095.96,Fashion products
+P0422,Ceiling Fan,193.46,Household goods / Home appliances
+P0423,Wooden Wardrobe,3055.68,Furniture goods
+P0424,LG Soundbar,1647.64,Electronic goods
+P0425,Midea Air Conditioner,2471.38,Electrical and refrigeration goods
+P0426,Midea Air Conditioner,2386.17,Electrical and refrigeration goods
+P0427,Chocolate Bar,4433.74,Food products / Food goods
+P0428,Steel Rebar,305.29,Construction materials / Building goods
+P0429,Electric Kettle,3839.4,Household goods / Home appliances
+P0430,Heineken Beer,1500.02,Beverage products
+P0431,Paint Acrylic,226.24,Chemical goods
+P0432,Steel Rebar,4066.97,Construction materials / Building goods
+P0433,Leather Jacket,4283.49,Fashion products
+P0434,Detergent Liquid,917.76,Chemical goods
+P0435,Natural Gas Cylinder,2405.34,Energy goods
+P0436,Perfume Chanel,1737.97,Cosmetics and personal care products
+P0437,Wooden Wardrobe,2659.24,Furniture goods
+P0438,Rice Grain,4079.16,Agricultural products
+P0439,Ballpoint Pen,1828.44,Stationery goods / Office supplies
+P0440,Electric Kettle,4616.62,Household goods / Home appliances
+P0441,PVC Pipe,4663.76,Plastic and rubber goods
+P0442,Leather Belt,707.67,Leather and footwear products
+P0443,Cuttlefish,2397.29,Aquatic / Seafood products
+P0444,Samsung Refrigerator,4089.55,Electrical and refrigeration goods
+P0445,Wooden Wardrobe,613.22,Furniture goods
+P0446,Denim Jeans,3866.69,Textile and garment goods
+P0447,Midea Air Conditioner,2307.95,Electrical and refrigeration goods
+P0448,Leather Wallet,2279.52,Leather and footwear products
+P0449,Diamond Necklace,745.64,Jewelry products
+P0450,Rice Grain,2679.18,Agricultural products
+P0451,Dining Table,4170.3,Furniture goods
+P0452,Cuttlefish,3154.76,Aquatic / Seafood products
+P0453,Silk Scarf,2122.2,Textile and garment goods
+P0454,PVC Pipe,156.13,Plastic and rubber goods
+P0455,Midea Air Conditioner,1591.9,Electrical and refrigeration goods
+P0456,Cashew Nuts,3094.64,Agricultural products
+P0457,Handmade Basket,4009.2,Handicraft goods / Artisan products
+P0458,Frozen Shrimp,4604.21,Aquatic / Seafood products
+P0459,Organic Rice,4444.44,Food products / Food goods
+P0460,Paint Acrylic,2774.75,Chemical goods
+P0461,HP Server Pro,3404.42,Information technology (IT) products
+P0462,Canned Tuna,2569.41,Food products / Food goods
+P0463,Leather Wallet,92.04,Leather and footwear products
+P0464,Honda Engine,1251.08,Automotive goods / Vehicle parts
+P0465,Hydroponic Lettuce,2928.34,High-tech agricultural products
+P0466,Portland Cement,2226.39,Construction materials / Building goods
+P0467,Rubber Tire,316.73,Plastic and rubber goods
+P0468,Natural Gas Cylinder,1392.96,Energy goods
+P0469,Dining Table,3902.33,Furniture goods
+P0470,Starbucks Coffee,3985.37,Beverage products
+P0471,Silk Scarf,496.89,Textile and garment goods
+P0472,Steel Rebar,2653.99,Construction materials / Building goods
+P0473,Denim Jeans,3787.26,Textile and garment goods
+P0474,Gold Ring,4320.41,Jewelry products
+P0475,Red Brick,738.66,Construction materials / Building goods
+P0476,Starbucks Coffee,2621.29,Beverage products
+P0477,Heineken Beer,416.86,Beverage products
+P0478,Ceiling Fan,3664.45,Household goods / Home appliances
+P0479,Steel Rebar,2888.38,Construction materials / Building goods
+P0480,Midea Air Conditioner,1826.46,Electrical and refrigeration goods
+P0481,Car Tire Michelin,972.2,Automotive goods / Vehicle parts
+P0482,Frozen Shrimp,4393.48,Aquatic / Seafood products
+P0483,Rubber Tire,3640.78,Plastic and rubber goods
+P0484,Hydraulic Pump,1040.13,Mechanical / Industrial goods
+P0485,Dell Laptop XPS,3051.02,Information technology (IT) products
+P0486,Automatic Drip Irrigation,2950.73,High-tech agricultural products
+P0487,Natural Gas Cylinder,3952.92,Energy goods
+P0488,PVC Pipe,1731.43,Plastic and rubber goods
+P0489,Toyota Brake Pad,1316.29,Automotive goods / Vehicle parts
+P0490,Dell Laptop XPS,2168.83,Information technology (IT) products
+P0491,Toyota Brake Pad,4877.37,Automotive goods / Vehicle parts
+P0492,Crude Oil Barrel,4020.62,Energy goods
+P0493,Leather Belt,4719.27,Leather and footwear products
+P0494,Doll Barbie,2846.89,Toy products
+P0495,Electric Kettle,3181.21,Household goods / Home appliances
+P0496,Coffee Beans,4854.38,Agricultural products
+P0497,Natural Gas Cylinder,980.47,Energy goods
+P0498,Notebook A4,4386.33,Stationery goods / Office supplies
+P0499,Hydroponic Lettuce,4433.82,High-tech agricultural products
+P0500,Denim Jeans,3068.86,Textile and garment goods
+P0501,Plastic Container,3426.8,Plastic and rubber goods
+P0502,Washing machine Toshiba,2269.57,Electrical and refrigeration goods
+P0503,Notebook A4,990.84,Stationery goods / Office supplies
+P0504,Industrial Motor,310.18,Mechanical / Industrial goods
+P0505,Steel Rebar,3569.55,Construction materials / Building goods
+P0506,Denim Jeans,2738.3,Textile and garment goods
+P0507,Cotton T-Shirt,1310.94,Textile and garment goods
+P0508,Samsung Galaxy S23,423.94,Electronic goods
+P0509,Samsung Galaxy S23,3005.83,Electronic goods
+P0510,Paracetamol 500mg,2881.21,Medical and pharmaceutical goods
+P0511,Steel Rebar,2290.0,Construction materials / Building goods
+P0512,Samsung Galaxy S23,922.76,Electronic goods
+P0513,Ceramic Vase,2448.39,Handicraft goods / Artisan products
+P0514,Organic Rice,406.85,Food products / Food goods
+P0515,Rice Cooker,3006.81,Household goods / Home appliances
+P0516,PVC Pipe,992.57,Plastic and rubber goods
+P0517,Crude Oil Barrel,4739.7,Energy goods
+P0518,Canned Tuna,4982.38,Food products / Food goods
+P0519,Crude Oil Barrel,3852.99,Energy goods
+P0520,Cuttlefish,4424.42,Aquatic / Seafood products
+P0521,Silk Scarf,4825.73,Textile and garment goods
+P0522,Industrial Motor,4117.56,Mechanical / Industrial goods
+P0523,Office Chair,4928.12,Furniture goods
+P0524,Thermometer,1540.11,Medical and pharmaceutical goods
+P0525,Coffee Beans,3812.08,Agricultural products
+P0526,Ceramic Vase,4641.48,Handicraft goods / Artisan products
+P0527,Canned Tuna,2370.88,Food products / Food goods
+P0528,Leather Belt,432.66,Leather and footwear products
+P0529,Stapler,4066.84,Stationery goods / Office supplies
+P0530,Cuttlefish,324.37,Aquatic / Seafood products
+P0531,Frozen Shrimp,339.55,Aquatic / Seafood products
+P0532,Salmon Fillet,3030.94,Aquatic / Seafood products
+P0533,Heineken Beer,3815.35,Beverage products
+P0534,Car Tire Michelin,263.07,Automotive goods / Vehicle parts
+P0535,Samsung Galaxy S23,1861.21,Electronic goods
+P0536,Organic Rice,3273.15,Food products / Food goods
+P0537,Thermometer,3001.1,Medical and pharmaceutical goods
+P0538,Lego Set,3051.13,Toy products
+P0539,Hydraulic Pump,1086.95,Mechanical / Industrial goods
+P0540,Shampoo Dove,4653.67,Cosmetics and personal care products
+P0541,Natural Gas Cylinder,1968.46,Energy goods
+P0542,HP Server Pro,3713.37,Information technology (IT) products
+P0543,Rice Cooker,787.83,Household goods / Home appliances
+P0544,Samsung Galaxy S23,4324.78,Electronic goods
+P0545,Stapler,1116.59,Stationery goods / Office supplies
+P0546,Cuttlefish,3985.27,Aquatic / Seafood products
+P0547,Toyota Brake Pad,2682.26,Automotive goods / Vehicle parts
+P0548,Silk Tie,194.02,Fashion products
+P0549,Ceramic Vase,526.89,Handicraft goods / Artisan products
+P0550,Honda Engine,4515.3,Automotive goods / Vehicle parts
+P0551,Plastic Container,1108.81,Plastic and rubber goods
+P0552,Nivea Cream,1414.2,Cosmetics and personal care products
+P0553,Midea Air Conditioner,4870.92,Electrical and refrigeration goods
+P0554,Plastic Container,3425.23,Plastic and rubber goods
+P0555,Ballpoint Pen,5.78,Stationery goods / Office supplies
+P0556,PVC Pipe,3483.72,Plastic and rubber goods
+P0557,Cisco Router,421.98,Information technology (IT) products
+P0558,Fertilizer NPK,3605.41,Chemical goods
+P0559,Cotton T-Shirt,1735.99,Textile and garment goods
+P0560,Leather Belt,3889.08,Leather and footwear products
+P0561,Fertilizer NPK,2340.93,Chemical goods
+P0562,Gold Ring,1306.72,Jewelry products
+P0563,Cuttlefish,2062.51,Aquatic / Seafood products
+P0564,Portland Cement,4103.73,Construction materials / Building goods
+P0565,LG Soundbar,4164.87,Electronic goods
+P0566,Coffee Beans,3630.22,Agricultural products
+P0567,Ballpoint Pen,4398.64,Stationery goods / Office supplies
+P0568,Smart Greenhouse,1664.75,High-tech agricultural products
+P0569,Rubber Tire,1672.42,Plastic and rubber goods
+P0570,Nivea Cream,3063.22,Cosmetics and personal care products
+P0571,Leather Belt,1909.67,Leather and footwear products
+P0572,Paracetamol 500mg,3638.59,Medical and pharmaceutical goods
+P0573,Nike Sneakers,4828.23,Leather and footwear products
+P0574,Wooden Wardrobe,2870.34,Furniture goods
+P0575,Frozen Shrimp,3325.55,Aquatic / Seafood products
+P0576,Toyota Brake Pad,4468.69,Automotive goods / Vehicle parts
+P0577,Rice Grain,3068.54,Agricultural products
+P0578,Frozen Shrimp,2723.02,Aquatic / Seafood products
+P0579,Paint Acrylic,4191.16,Chemical goods
+P0580,Handmade Basket,3961.87,Handicraft goods / Artisan products
+P0581,Ceiling Fan,4825.05,Household goods / Home appliances
+P0582,Ballpoint Pen,1317.12,Stationery goods / Office supplies
+P0583,Plastic Container,4547.76,Plastic and rubber goods
+P0584,Dining Table,4796.7,Furniture goods
+P0585,Handmade Basket,3141.54,Handicraft goods / Artisan products
+P0586,Cuttlefish,1188.18,Aquatic / Seafood products
+P0587,Plastic Container,2564.57,Plastic and rubber goods
+P0588,Chocolate Bar,3276.54,Food products / Food goods
+P0589,Silk Tie,132.82,Fashion products
+P0590,Honda Engine,2842.28,Automotive goods / Vehicle parts
+P0591,Doll Barbie,4108.83,Toy products
+P0592,Leather Wallet,1561.92,Leather and footwear products
+P0593,Cisco Router,2298.13,Information technology (IT) products
+P0594,Toyota Brake Pad,946.06,Automotive goods / Vehicle parts
+P0595,Cotton T-Shirt,674.9,Textile and garment goods
+P0596,Perfume Chanel,3403.29,Cosmetics and personal care products
+P0597,Industrial Motor,4590.04,Mechanical / Industrial goods
+P0598,Thermometer,1790.53,Medical and pharmaceutical goods
+P0599,Lego Set,1763.47,Toy products
+P0600,Cotton T-Shirt,3992.66,Textile and garment goods
+P0601,HP Server Pro,309.94,Information technology (IT) products
+P0602,Rubber Tire,1081.09,Plastic and rubber goods
+P0603,Paracetamol 500mg,4370.37,Medical and pharmaceutical goods
+P0604,Steel Rebar,2553.97,Construction materials / Building goods
+P0605,Automatic Drip Irrigation,4309.79,High-tech agricultural products
+P0606,Midea Air Conditioner,1269.47,Electrical and refrigeration goods
+P0607,Salmon Fillet,464.43,Aquatic / Seafood products
+P0608,Coca Cola,909.74,Beverage products
+P0609,Lego Set,2098.18,Toy products
+P0610,Stapler,889.62,Stationery goods / Office supplies
+P0611,Ballpoint Pen,109.27,Stationery goods / Office supplies
+P0612,Nivea Cream,1613.2,Cosmetics and personal care products
+P0613,Leather Belt,2070.25,Leather and footwear products
+P0614,Wooden Wardrobe,1804.62,Furniture goods
+P0615,Silk Tie,4416.21,Fashion products
+P0616,Coal 50kg,646.03,Energy goods
+P0617,Washing machine Toshiba,3260.61,Electrical and refrigeration goods
+P0618,Hydroponic Lettuce,3240.41,High-tech agricultural products
+P0619,Rice Grain,2739.33,Agricultural products
+P0620,Doll Barbie,1341.64,Toy products
+P0621,Samsung Refrigerator,1043.47,Electrical and refrigeration goods
+P0622,Samsung Galaxy S23,1565.13,Electronic goods
+P0623,Coca Cola,795.49,Beverage products
+P0624,HP Server Pro,3406.36,Information technology (IT) products
+P0625,Leather Jacket,310.89,Fashion products
+P0626,Starbucks Coffee,4743.54,Beverage products
+P0627,Honda Engine,3294.03,Automotive goods / Vehicle parts
+P0628,Coca Cola,258.87,Beverage products
+P0629,Office Chair,3057.84,Furniture goods
+P0630,Gold Ring,2300.23,Jewelry products
+P0631,Leather Belt,308.26,Leather and footwear products
+P0632,Remote Car,463.58,Toy products
+P0633,Automatic Drip Irrigation,426.67,High-tech agricultural products
+P0634,Organic Rice,4774.91,Food products / Food goods
+P0635,Cotton T-Shirt,380.21,Textile and garment goods
+P0636,Toyota Brake Pad,476.92,Automotive goods / Vehicle parts
+P0637,Ceramic Vase,1601.16,Handicraft goods / Artisan products
+P0638,Electric Kettle,4219.19,Household goods / Home appliances
+P0639,Remote Car,4521.19,Toy products
+P0640,Cisco Router,909.98,Information technology (IT) products
+P0641,Heineken Beer,3583.18,Beverage products
+P0642,Leather Belt,57.79,Leather and footwear products
+P0643,Canned Tuna,4306.88,Food products / Food goods
+P0644,Silk Scarf,1673.46,Textile and garment goods
+P0645,Canned Tuna,4366.31,Food products / Food goods
+P0646,Industrial Motor,681.98,Mechanical / Industrial goods
+P0647,Dell Laptop XPS,653.46,Information technology (IT) products
+P0648,Stapler,3207.71,Stationery goods / Office supplies
+P0649,CNC Machine,3324.51,Mechanical / Industrial goods
+P0650,Ceramic Vase,3175.32,Handicraft goods / Artisan products
+P0651,Washing machine Toshiba,4901.85,Electrical and refrigeration goods
+P0652,Silk Tie,447.96,Fashion products
+P0653,Organic Rice,3071.1,Food products / Food goods
+P0654,Fertilizer NPK,2880.88,Chemical goods
+P0655,Sunglasses Ray-Ban,2736.19,Fashion products
+P0656,Starbucks Coffee,1065.3,Beverage products
+P0657,PVC Pipe,3629.88,Plastic and rubber goods
+P0658,Leather Belt,3678.94,Leather and footwear products
+P0659,Honda Engine,1780.44,Automotive goods / Vehicle parts
+P0660,Automatic Drip Irrigation,1139.37,High-tech agricultural products
+P0661,Leather Jacket,1515.39,Fashion products
+P0662,Hydroponic Lettuce,1358.73,High-tech agricultural products
+P0663,Plastic Container,4679.07,Plastic and rubber goods
+P0664,Dining Table,821.32,Furniture goods
+P0665,Gold Ring,82.97,Jewelry products
+P0666,Canned Tuna,2554.12,Food products / Food goods
+P0667,Office Chair,2134.69,Furniture goods
+P0668,Portland Cement,4750.41,Construction materials / Building goods
+P0669,Toyota Brake Pad,4992.67,Automotive goods / Vehicle parts
+P0670,Salmon Fillet,4080.12,Aquatic / Seafood products
+P0671,Steel Rebar,1435.06,Construction materials / Building goods
+P0672,Frozen Shrimp,2076.13,Aquatic / Seafood products
+P0673,Toyota Brake Pad,4411.27,Automotive goods / Vehicle parts
+P0674,Cisco Router,838.79,Information technology (IT) products
+P0675,Leather Jacket,205.98,Fashion products
+P0676,Coca Cola,280.86,Beverage products
+P0677,HP Server Pro,2299.49,Information technology (IT) products
+P0678,Dell Laptop XPS,3529.46,Information technology (IT) products
+P0679,Silk Scarf,697.48,Textile and garment goods
+P0680,LG Soundbar,3241.61,Electronic goods
+P0681,Sunglasses Ray-Ban,2346.67,Fashion products
+P0682,Diamond Necklace,3351.12,Jewelry products
+P0683,Canned Tuna,1614.79,Food products / Food goods
+P0684,Thermometer,4266.0,Medical and pharmaceutical goods
+P0685,Nike Sneakers,4335.05,Leather and footwear products
+P0686,Coal 50kg,3564.83,Energy goods
+P0687,Honda Engine,850.33,Automotive goods / Vehicle parts
+P0688,Nike Sneakers,680.07,Leather and footwear products
+P0689,Thermometer,2906.69,Medical and pharmaceutical goods
+P0690,Paracetamol 500mg,4348.15,Medical and pharmaceutical goods
+P0691,Smart Greenhouse,2676.15,High-tech agricultural products
+P0692,Rice Cooker,2358.41,Household goods / Home appliances
+P0693,Car Tire Michelin,1429.46,Automotive goods / Vehicle parts
+P0694,Wooden Wardrobe,1947.09,Furniture goods
+P0695,Remote Car,3676.61,Toy products
+P0696,Silk Scarf,1214.4,Textile and garment goods
+P0697,Thermometer,2615.13,Medical and pharmaceutical goods
+P0698,Fertilizer NPK,4959.18,Chemical goods
+P0699,Car Tire Michelin,4904.77,Automotive goods / Vehicle parts
+P0700,Toyota Brake Pad,83.38,Automotive goods / Vehicle parts
+P0701,Midea Air Conditioner,2767.99,Electrical and refrigeration goods
+P0702,Cotton T-Shirt,1311.6,Textile and garment goods
+P0703,Dining Table,845.32,Furniture goods
+P0704,Chocolate Bar,374.54,Food products / Food goods
+P0705,Wooden Wardrobe,1740.3,Furniture goods
+P0706,LG Soundbar,3233.1,Electronic goods
+P0707,Washing machine Toshiba,2515.05,Electrical and refrigeration goods
+P0708,Denim Jeans,3081.74,Textile and garment goods
+P0709,Silk Tie,1396.06,Fashion products
+P0710,Leather Belt,4775.55,Leather and footwear products
+P0711,Organic Rice,27.4,Food products / Food goods
+P0712,Ceiling Fan,1433.08,Household goods / Home appliances
+P0713,Plastic Container,4254.15,Plastic and rubber goods
+P0714,Organic Rice,1186.98,Food products / Food goods
+P0715,Samsung Refrigerator,1901.83,Electrical and refrigeration goods
+P0716,Frozen Shrimp,1374.8,Aquatic / Seafood products
+P0717,Cashew Nuts,4829.55,Agricultural products
+P0718,Silk Scarf,4155.95,Textile and garment goods
+P0719,Dell Laptop XPS,3754.07,Information technology (IT) products
+P0720,Smart Greenhouse,2863.22,High-tech agricultural products
+P0721,Starbucks Coffee,4366.97,Beverage products
+P0722,PVC Pipe,3385.17,Plastic and rubber goods
+P0723,Steel Rebar,3910.32,Construction materials / Building goods
+P0724,Smart Greenhouse,1267.82,High-tech agricultural products
+P0725,Dining Table,2402.0,Furniture goods
+P0726,Hydraulic Pump,595.54,Mechanical / Industrial goods
+P0727,Toyota Brake Pad,2178.58,Automotive goods / Vehicle parts
+P0728,Coffee Beans,3879.1,Agricultural products
+P0729,Washing machine Toshiba,699.0,Electrical and refrigeration goods
+P0730,Paint Acrylic,1105.45,Chemical goods
+P0731,Cisco Router,2881.2,Information technology (IT) products
+P0732,Leather Jacket,3056.22,Fashion products
+P0733,Paint Acrylic,3008.94,Chemical goods
+P0734,Silver Bracelet,4892.7,Jewelry products
+P0735,Fertilizer NPK,2506.95,Chemical goods
+P0736,Fertilizer NPK,4362.9,Chemical goods
+P0737,Natural Gas Cylinder,2522.57,Energy goods
+P0738,Natural Gas Cylinder,2891.92,Energy goods
+P0739,Silver Bracelet,2669.88,Jewelry products
+P0740,Automatic Drip Irrigation,378.76,High-tech agricultural products
+P0741,Canned Tuna,2103.95,Food products / Food goods
+P0742,Fertilizer NPK,1422.95,Chemical goods
+P0743,HP Server Pro,4737.61,Information technology (IT) products
+P0744,Leather Wallet,1656.28,Leather and footwear products
+P0745,Leather Wallet,2010.99,Leather and footwear products
+P0746,Starbucks Coffee,2169.48,Beverage products
+P0747,Perfume Chanel,3125.97,Cosmetics and personal care products
+P0748,Coca Cola,427.61,Beverage products
+P0749,Dell Laptop XPS,215.07,Information technology (IT) products
+P0750,Starbucks Coffee,3465.78,Beverage products
+P0751,Gold Ring,2470.66,Jewelry products
+P0752,iPhone 15,3051.21,Electronic goods
+P0753,Remote Car,4504.13,Toy products
+P0754,Nivea Cream,2452.63,Cosmetics and personal care products
+P0755,Ballpoint Pen,4702.66,Stationery goods / Office supplies
+P0756,Frozen Shrimp,3573.66,Aquatic / Seafood products
+P0757,Stapler,4344.15,Stationery goods / Office supplies
+P0758,Smart Greenhouse,1980.18,High-tech agricultural products
+P0759,Diamond Necklace,4932.3,Jewelry products
+P0760,Silk Scarf,2191.01,Textile and garment goods
+P0761,Fertilizer NPK,2095.87,Chemical goods
+P0762,Detergent Liquid,3759.85,Chemical goods
+P0763,Silver Bracelet,3070.22,Jewelry products
+P0764,Coal 50kg,1581.9,Energy goods
+P0765,Coal 50kg,3500.1,Energy goods
+P0766,Coal 50kg,796.39,Energy goods
+P0767,Samsung Refrigerator,2492.8,Electrical and refrigeration goods
+P0768,Leather Jacket,513.06,Fashion products
+P0769,Surgical Mask,4270.96,Medical and pharmaceutical goods
+P0770,Fertilizer NPK,1498.89,Chemical goods
+P0771,Handmade Basket,3835.17,Handicraft goods / Artisan products
+P0772,Notebook A4,4591.27,Stationery goods / Office supplies
+P0773,Red Brick,2432.0,Construction materials / Building goods
+P0774,Cuttlefish,1593.08,Aquatic / Seafood products
+P0775,Leather Belt,4584.86,Leather and footwear products
+P0776,Silk Scarf,4385.3,Textile and garment goods
+P0777,Wood Carving,3979.8,Handicraft goods / Artisan products
+P0778,Hydraulic Pump,4534.55,Mechanical / Industrial goods
+P0779,Dining Table,1220.26,Furniture goods
+P0780,Cotton T-Shirt,560.15,Textile and garment goods
+P0781,Silk Tie,3544.04,Fashion products
+P0782,Nike Sneakers,1273.32,Leather and footwear products
+P0783,Surgical Mask,2677.74,Medical and pharmaceutical goods
+P0784,Hydraulic Pump,4749.96,Mechanical / Industrial goods
+P0785,Natural Gas Cylinder,3787.88,Energy goods
+P0786,Sony TV 55inch,210.45,Electronic goods
+P0787,Diamond Necklace,2990.46,Jewelry products
+P0788,Sunglasses Ray-Ban,4805.69,Fashion products
+P0789,Honda Engine,2594.87,Automotive goods / Vehicle parts
+P0790,Leather Jacket,2134.49,Fashion products
+P0791,Heineken Beer,541.53,Beverage products
+P0792,Rice Cooker,3637.25,Household goods / Home appliances
+P0793,Lego Set,2834.58,Toy products
+P0794,Frozen Shrimp,2985.96,Aquatic / Seafood products
+P0795,LG Soundbar,4346.18,Electronic goods
+P0796,Detergent Liquid,1974.78,Chemical goods
+P0797,Denim Jeans,3774.86,Textile and garment goods
+P0798,Automatic Drip Irrigation,2717.95,High-tech agricultural products
+P0799,Industrial Motor,4527.91,Mechanical / Industrial goods
+P0800,Dell Laptop XPS,130.81,Information technology (IT) products
+P0801,Honda Engine,224.31,Automotive goods / Vehicle parts
+P0802,Silk Tie,2785.11,Fashion products
+P0803,Diamond Necklace,826.9,Jewelry products
+P0804,Starbucks Coffee,695.85,Beverage products
+P0805,Wooden Wardrobe,252.34,Furniture goods
+P0806,Ballpoint Pen,3548.73,Stationery goods / Office supplies
+P0807,Cisco Router,4724.9,Information technology (IT) products
+P0808,Starbucks Coffee,1762.75,Beverage products
+P0809,Shampoo Dove,862.89,Cosmetics and personal care products
+P0810,Gold Ring,3859.04,Jewelry products
+P0811,Perfume Chanel,2625.93,Cosmetics and personal care products
+P0812,Cisco Router,1363.19,Information technology (IT) products
+P0813,Salmon Fillet,1335.99,Aquatic / Seafood products
+P0814,Industrial Motor,4944.07,Mechanical / Industrial goods
+P0815,Wood Carving,4139.27,Handicraft goods / Artisan products
+P0816,Smart Greenhouse,626.07,High-tech agricultural products
+P0817,Surgical Mask,580.12,Medical and pharmaceutical goods
+P0818,Dining Table,1113.42,Furniture goods
+P0819,Cuttlefish,214.34,Aquatic / Seafood products
+P0820,Electric Kettle,3096.86,Household goods / Home appliances
+P0821,Shampoo Dove,1034.25,Cosmetics and personal care products
+P0822,Fertilizer NPK,1399.64,Chemical goods
+P0823,Diamond Necklace,1016.33,Jewelry products
+P0824,Dell Laptop XPS,4641.85,Information technology (IT) products
+P0825,Cashew Nuts,2392.59,Agricultural products
+P0826,Notebook A4,1757.64,Stationery goods / Office supplies
+P0827,Samsung Galaxy S23,649.32,Electronic goods
+P0828,Smart Greenhouse,2329.47,High-tech agricultural products
+P0829,Sunglasses Ray-Ban,2612.73,Fashion products
+P0830,Fertilizer NPK,1818.75,Chemical goods
+P0831,Sunglasses Ray-Ban,2072.66,Fashion products
+P0832,Chocolate Bar,2015.57,Food products / Food goods
+P0833,Organic Rice,443.75,Food products / Food goods
+P0834,Coca Cola,3943.13,Beverage products
+P0835,Red Brick,3917.36,Construction materials / Building goods
+P0836,Coca Cola,2345.37,Beverage products
+P0837,Dining Table,4246.16,Furniture goods
+P0838,Perfume Chanel,4713.24,Cosmetics and personal care products
+P0839,Steel Rebar,2171.58,Construction materials / Building goods
+P0840,Cashew Nuts,4115.5,Agricultural products
+P0841,Coffee Beans,3083.32,Agricultural products
+P0842,Lego Set,2699.69,Toy products
+P0843,Samsung Refrigerator,4669.0,Electrical and refrigeration goods
+P0844,Chocolate Bar,3697.59,Food products / Food goods
+P0845,Diamond Necklace,4909.6,Jewelry products
+P0846,Sunglasses Ray-Ban,2632.33,Fashion products
+P0847,Honda Engine,4464.38,Automotive goods / Vehicle parts
+P0848,Toyota Brake Pad,2129.14,Automotive goods / Vehicle parts
+P0849,Sunglasses Ray-Ban,3515.23,Fashion products
+P0850,Detergent Liquid,881.2,Chemical goods
+P0851,Hydraulic Pump,351.18,Mechanical / Industrial goods
+P0852,Cisco Router,2308.15,Information technology (IT) products
+P0853,Doll Barbie,4450.95,Toy products
+P0854,Plastic Container,2713.79,Plastic and rubber goods
+P0855,Starbucks Coffee,2937.58,Beverage products
+P0856,Smart Greenhouse,4333.09,High-tech agricultural products
+P0857,Midea Air Conditioner,3482.54,Electrical and refrigeration goods
+P0858,Samsung Galaxy S23,43.95,Electronic goods
+P0859,Red Brick,4169.37,Construction materials / Building goods
+P0860,Sunglasses Ray-Ban,3954.08,Fashion products
+P0861,Silver Bracelet,3997.69,Jewelry products
+P0862,Hydraulic Pump,3633.03,Mechanical / Industrial goods
+P0863,Hydroponic Lettuce,4981.56,High-tech agricultural products
+P0864,Handmade Basket,249.24,Handicraft goods / Artisan products
+P0865,Salmon Fillet,273.63,Aquatic / Seafood products
+P0866,Silk Scarf,2310.82,Textile and garment goods
+P0867,Steel Rebar,1804.65,Construction materials / Building goods
+P0868,Leather Jacket,1175.54,Fashion products
+P0869,Perfume Chanel,1295.48,Cosmetics and personal care products
+P0870,Sony TV 55inch,68.47,Electronic goods
+P0871,Doll Barbie,1966.51,Toy products
+P0872,Coffee Beans,4236.28,Agricultural products
+P0873,LG Soundbar,4179.87,Electronic goods
+P0874,Nike Sneakers,795.82,Leather and footwear products
+P0875,Frozen Shrimp,3738.14,Aquatic / Seafood products
+P0876,Cuttlefish,2881.58,Aquatic / Seafood products
+P0877,Automatic Drip Irrigation,4947.85,High-tech agricultural products
+P0878,Salmon Fillet,806.79,Aquatic / Seafood products
+P0879,Leather Wallet,329.34,Leather and footwear products
+P0880,Thermometer,1142.62,Medical and pharmaceutical goods
+P0881,Gold Ring,2320.01,Jewelry products
+P0882,Notebook A4,1182.67,Stationery goods / Office supplies
+P0883,Toyota Brake Pad,3905.56,Automotive goods / Vehicle parts
+P0884,Coca Cola,4117.77,Beverage products
+P0885,Paracetamol 500mg,3270.07,Medical and pharmaceutical goods
+P0886,Midea Air Conditioner,1059.29,Electrical and refrigeration goods
+P0887,Gold Ring,3425.65,Jewelry products
+P0888,Dell Laptop XPS,202.81,Information technology (IT) products
+P0889,Paracetamol 500mg,2194.49,Medical and pharmaceutical goods
+P0890,Midea Air Conditioner,4257.97,Electrical and refrigeration goods
+P0891,Cuttlefish,3630.17,Aquatic / Seafood products
+P0892,Ceiling Fan,1279.47,Household goods / Home appliances
+P0893,Paracetamol 500mg,587.56,Medical and pharmaceutical goods
+P0894,Starbucks Coffee,4804.75,Beverage products
+P0895,Shampoo Dove,4486.19,Cosmetics and personal care products
+P0896,Plastic Container,339.66,Plastic and rubber goods
+P0897,Detergent Liquid,2788.13,Chemical goods
+P0898,Ceiling Fan,4736.19,Household goods / Home appliances
+P0899,Frozen Shrimp,3649.78,Aquatic / Seafood products
+P0900,Stapler,1025.48,Stationery goods / Office supplies
+P0901,Paint Acrylic,3729.99,Chemical goods
+P0902,Canned Tuna,4226.86,Food products / Food goods
+P0903,Nivea Cream,1359.73,Cosmetics and personal care products
+P0904,Silver Bracelet,1949.4,Jewelry products
+P0905,Surgical Mask,4390.88,Medical and pharmaceutical goods
+P0906,Natural Gas Cylinder,205.54,Energy goods
+P0907,HP Server Pro,1900.78,Information technology (IT) products
+P0908,CNC Machine,1199.54,Mechanical / Industrial goods
+P0909,Stapler,4756.29,Stationery goods / Office supplies
+P0910,Hydraulic Pump,4242.82,Mechanical / Industrial goods
+P0911,Salmon Fillet,2667.2,Aquatic / Seafood products
+P0912,Midea Air Conditioner,1954.31,Electrical and refrigeration goods
+P0913,Crude Oil Barrel,2652.38,Energy goods
+P0914,iPhone 15,3923.34,Electronic goods
+P0915,Rice Cooker,449.06,Household goods / Home appliances
+P0916,Coca Cola,2257.5,Beverage products
+P0917,Chocolate Bar,2506.68,Food products / Food goods
+P0918,Smart Greenhouse,2078.54,High-tech agricultural products
+P0919,Ballpoint Pen,3514.17,Stationery goods / Office supplies
+P0920,Hydroponic Lettuce,4915.13,High-tech agricultural products
+P0921,Dining Table,3876.61,Furniture goods
+P0922,Detergent Liquid,3947.69,Chemical goods
+P0923,Diamond Necklace,487.33,Jewelry products
+P0924,Office Chair,776.28,Furniture goods
+P0925,Leather Belt,3462.57,Leather and footwear products
+P0926,Smart Greenhouse,1714.87,High-tech agricultural products
+P0927,Cotton T-Shirt,1053.28,Textile and garment goods
+P0928,Ceiling Fan,4520.52,Household goods / Home appliances
+P0929,Doll Barbie,4591.25,Toy products
+P0930,Thermometer,4873.54,Medical and pharmaceutical goods
+P0931,Paint Acrylic,740.8,Chemical goods
+P0932,Ceramic Vase,1534.3,Handicraft goods / Artisan products
+P0933,Heineken Beer,4718.62,Beverage products
+P0934,Midea Air Conditioner,489.15,Electrical and refrigeration goods
+P0935,Leather Wallet,2688.01,Leather and footwear products
+P0936,Paracetamol 500mg,3015.75,Medical and pharmaceutical goods
+P0937,Cashew Nuts,3184.62,Agricultural products
+P0938,Ceiling Fan,3106.06,Household goods / Home appliances
+P0939,Electric Kettle,4130.47,Household goods / Home appliances
+P0940,Honda Engine,4697.22,Automotive goods / Vehicle parts
+P0941,Rice Grain,383.43,Agricultural products
+P0942,Silver Bracelet,4156.65,Jewelry products
+P0943,Plastic Container,3293.52,Plastic and rubber goods
+P0944,Silk Scarf,2697.19,Textile and garment goods
+P0945,Coal 50kg,4872.15,Energy goods
+P0946,Washing machine Toshiba,2084.06,Electrical and refrigeration goods
+P0947,Cotton T-Shirt,3406.54,Textile and garment goods
+P0948,Gold Ring,4467.49,Jewelry products
+P0949,Midea Air Conditioner,4444.31,Electrical and refrigeration goods
+P0950,Thermometer,154.59,Medical and pharmaceutical goods
+P0951,Fertilizer NPK,899.19,Chemical goods
+P0952,Notebook A4,851.7,Stationery goods / Office supplies
+P0953,Samsung Galaxy S23,198.05,Electronic goods
+P0954,Rice Grain,816.94,Agricultural products
+P0955,Honda Engine,3083.75,Automotive goods / Vehicle parts
+P0956,Coffee Beans,1586.83,Agricultural products
+P0957,Organic Rice,1079.39,Food products / Food goods
+P0958,Paracetamol 500mg,3543.31,Medical and pharmaceutical goods
+P0959,Chocolate Bar,3442.64,Food products / Food goods
+P0960,Thermometer,3830.6,Medical and pharmaceutical goods
+P0961,Samsung Refrigerator,2044.59,Electrical and refrigeration goods
+P0962,CNC Machine,2511.92,Mechanical / Industrial goods
+P0963,Ballpoint Pen,1247.31,Stationery goods / Office supplies
+P0964,Silk Tie,4177.24,Fashion products
+P0965,Notebook A4,2573.34,Stationery goods / Office supplies
+P0966,Hydroponic Lettuce,2246.94,High-tech agricultural products
+P0967,Crude Oil Barrel,2459.37,Energy goods
+P0968,Salmon Fillet,1788.21,Aquatic / Seafood products
+P0969,Gold Ring,2964.12,Jewelry products
+P0970,Ceramic Vase,1048.49,Handicraft goods / Artisan products
+P0971,Ceiling Fan,4245.17,Household goods / Home appliances
+P0972,Denim Jeans,4386.47,Textile and garment goods
+P0973,Hydroponic Lettuce,1657.7,High-tech agricultural products
+P0974,Surgical Mask,4017.24,Medical and pharmaceutical goods
+P0975,Rice Grain,755.75,Agricultural products
+P0976,PVC Pipe,2979.73,Plastic and rubber goods
+P0977,Gold Ring,1909.24,Jewelry products
+P0978,Frozen Shrimp,4866.78,Aquatic / Seafood products
+P0979,Steel Rebar,3020.36,Construction materials / Building goods
+P0980,Rice Grain,1231.33,Agricultural products
+P0981,Hydraulic Pump,649.19,Mechanical / Industrial goods
+P0982,Hydraulic Pump,2798.6,Mechanical / Industrial goods
+P0983,Automatic Drip Irrigation,1719.93,High-tech agricultural products
+P0984,Rice Cooker,247.61,Household goods / Home appliances
+P0985,Ceiling Fan,1167.91,Household goods / Home appliances
+P0986,Toyota Brake Pad,2808.03,Automotive goods / Vehicle parts
+P0987,Wooden Wardrobe,3084.53,Furniture goods
+P0988,Thermometer,2116.1,Medical and pharmaceutical goods
+P0989,Ceramic Vase,2730.02,Handicraft goods / Artisan products
+P0990,Leather Jacket,3821.41,Fashion products
+P0991,Leather Belt,3793.11,Leather and footwear products
+P0992,Sunglasses Ray-Ban,4863.53,Fashion products
+P0993,Doll Barbie,261.19,Toy products
+P0994,Hydroponic Lettuce,4880.27,High-tech agricultural products
+P0995,Frozen Shrimp,2632.96,Aquatic / Seafood products
+P0996,Smart Greenhouse,4954.56,High-tech agricultural products
+P0997,Toyota Brake Pad,1103.04,Automotive goods / Vehicle parts
+P0998,Coal 50kg,4288.46,Energy goods
+P0999,Rice Grain,4154.88,Agricultural products
+P1000,Office Chair,4487.67,Furniture goods
